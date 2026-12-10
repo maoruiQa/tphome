@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "tphome",
+  "version": "${version}",
+  "name": "TP Home",
+  "description": "Set your home at your standpoint and go home whenever you want.",
+  "authors": [
+    "Rui Mao"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/plugin/tphome",
+    "sources": "https://github.com/maoruiQa/tphome",
+    "issues": "https://github.com/maoruiQa/tphome/issues"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.tphome.simplygohome.TPHome"
+    ],
+    "client": [
+      "com.tphome.simplygohome.TPHomeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version_range}",
+    "fabric-api": "*"
+  }
+}

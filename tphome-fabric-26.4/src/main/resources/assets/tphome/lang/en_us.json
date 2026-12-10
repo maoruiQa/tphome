@@ -1,0 +1,16 @@
+{
+  "itemGroup.tphome": "Example Mod Tab",
+  "block.tphome.example_block": "Example Block",
+  "item.tphome.example_item": "Example Item",
+
+  "tphome.configuration.title": "tphome Configs",
+  "tphome.configuration.section.tphome.common.toml": "tphome Configs",
+  "tphome.configuration.section.tphome.common.toml.title": "tphome Configs",
+  "tphome.configuration.items": "Item List",
+  "tphome.configuration.logDirtBlock": "Log Dirt Block",
+  "tphome.configuration.magicNumberIntroduction": "Magic Number Text",
+  "tphome.configuration.magicNumber": "Magic Number",
+
+  "key.categories.tphome": "TP Home",
+  "key.tphome.open_gui": "Open Home Menu"
+}
